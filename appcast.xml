@@ -4,19 +4,29 @@
     <title>Shoot Desk</title>
     <language>en</language>
     <item>
+      <title>Shoot Desk 1.2</title>
+      <pubDate>Mon, 14 Dec 2026 16:40:35 -0800</pubDate>
+      <sparkle:version>3</sparkle:version>
+      <sparkle:shortVersionString>1.2</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[
+<h2>Shoot Desk 1.2</h2>
+<ul><li>Faster, clearer import with a working progress spinner and progress bars</li><li>Card strip, check marks and plain-language messages cleaned up</li><li>Stray system files on cards are ignored</li><li>Sort list scrolls properly; second address entry fixed</li><li>Camera clock offset handled (no more false orange flags)</li><li>Warns before copying the same card twice; no more &quot;-1&quot; duplicates</li><li>Handoff cleanup: photo-only shoots hide video, labeled notes, Dropbox link filled in automatically with a Copy button, moves to Handoff on upload</li></ul>
+<p>Known: assign photos by dragging or number keys for now; right-click assign fix is coming in the next update.</p>
+      ]]></description>
+      <enclosure
+        url="https://github.com/becryer/shoot-desk-updates/releases/download/v1.2/ShootDesk-1.2.zip"
+        length="4203573"
+        type="application/octet-stream"
+        sparkle:edSignature="dA8AWyoDfo912GF8iIFzNqJh0+8+i+hX/7PePO8TtIkRk0b4DC9Pxqvmnx3f1Qoszf4P8ozMiXG2BnqFHkYRCw==" />
+    </item>
+    <item>
       <title>Shoot Desk 1.1</title>
       <pubDate>Fri, 04 Dec 2026 02:35:05 -0800</pubDate>
       <sparkle:version>2</sparkle:version>
       <sparkle:shortVersionString>1.1</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
-      <description><![CDATA[
-<p>Sort is the part of the day that used to get stuck, and this version is built around that.</p>
-<p>Photos from every camera sit on one timeline. A pause on the 5D while the drone is flying is not treated as a new house. A real gap, with nothing from any camera, is. You see the groups first and approve them before anything moves. Photos you placed yourself stay where you put them.</p>
-<p>If a camera clock is off by a whole hour, Shoot Desk says so and can apply that correction for sorting only. The files on the card are not changed. GPS on the drone is used when it is close to the address. If it is not, the appointment time is used instead. There is always a way to finish by hand.</p>
-<p>Each photo shows why it landed where it did: GPS, time, a gap, or you. Unsure ones have an orange outline, and Review jumps to them. While that review is on, Select All, Looks right, and Move to apply only to the photos on screen.</p>
-<p>Copy reads each file once, checks the copy on the drive, and can pick up where it left off if the drive is unplugged or the card comes back with different files. A copy to Extreme Pro says the files were checked and to keep the card until Deliver finishes. The card is called safe to format only after Deliver has checked Dropbox too. Shoot Desk never formats the card.</p>
-<p>The app checks for an update each time it opens and asks before installing one.</p>
-      ]]></description>
+      
       <enclosure
         url="https://github.com/becryer/shoot-desk-updates/releases/download/v1.1/ShootDesk-1.1.zip"
         length="4065425"
