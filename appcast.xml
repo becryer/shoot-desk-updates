@@ -5,15 +5,27 @@
     <language>en</language>
     <item>
       <title>Shoot Desk 1.2</title>
+      <pubDate>Mon, 14 Dec 2026 18:49:30 -0800</pubDate>
+      <sparkle:version>4</sparkle:version>
+      <sparkle:shortVersionString>1.2</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[
+<h2>Shoot Desk 1.2 (build 4)</h2>
+<ul><li>Right-click or &quot;Move to…&quot; now moves photos to the shoot you pick</li><li>Sort page no longer scrolls into empty white space</li><li>Check marks on Sort, Deliver and Handoff now appear when each step is done, and stay after you leave the page</li><li>Dropbox sync counts the files actually in your photo folder, so it no longer sits at 0 of 624</li><li>Dropbox link fills in on its own. There is also a &quot;Get Dropbox link&quot; button to try again, a box to paste it, and a &quot;Copy Dropbox link&quot; button</li><li>Your photo notes are saved as you type and are still there if you close and reopen the app. They post to Special Notes in Monday, and the Loom link posts to Video Instructions</li><li>After Handoff, a green &quot;Sent to your editor&quot; screen shows what was posted, with an &quot;Open in Monday&quot; button</li><li>Record Loom opens Loom and fills in the link when you copy it</li><li>Raw files go into the existing folder in Real Estate Listings &gt; To Be Edited - Real Estate Photos, and the &quot;(X)&quot; in folder names is replaced with the real file count</li><li>After a successful handoff, &quot;Start next shoot&quot; clears Shoot Desk, and it opens fresh next launch</li><li>New &quot;New shoot&quot; button and File menu item (Shift-Command-N). It warns you first if the shoot hasn&#x27;t been handed off yet</li><li>Clearing never deletes photos from your card, drives or Dropbox, and keeps your Monday and folder settings</li></ul>
+      ]]></description>
+      <enclosure
+        url="https://github.com/becryer/shoot-desk-updates/releases/download/v1.2/ShootDesk-1.2-b4.zip"
+        length="4321575"
+        type="application/octet-stream"
+        sparkle:edSignature="q0FGztNqb2pqN9Ralmc1Enoaj7/bljmxvuhVH7hzjBsquf3IMumhJ7OhSsHPoxYFp0A65vUf6cWZD3kK/V5mAg==" />
+    </item>
+    <item>
+      <title>Shoot Desk 1.2</title>
       <pubDate>Mon, 14 Dec 2026 16:40:35 -0800</pubDate>
       <sparkle:version>3</sparkle:version>
       <sparkle:shortVersionString>1.2</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
-      <description><![CDATA[
-<h2>Shoot Desk 1.2</h2>
-<ul><li>Faster, clearer import with a working progress spinner and progress bars</li><li>Card strip, check marks and plain-language messages cleaned up</li><li>Stray system files on cards are ignored</li><li>Sort list scrolls properly; second address entry fixed</li><li>Camera clock offset handled (no more false orange flags)</li><li>Warns before copying the same card twice; no more &quot;-1&quot; duplicates</li><li>Handoff cleanup: photo-only shoots hide video, labeled notes, Dropbox link filled in automatically with a Copy button, moves to Handoff on upload</li></ul>
-<p>Known: assign photos by dragging or number keys for now; right-click assign fix is coming in the next update.</p>
-      ]]></description>
+      
       <enclosure
         url="https://github.com/becryer/shoot-desk-updates/releases/download/v1.2/ShootDesk-1.2.zip"
         length="4203573"
